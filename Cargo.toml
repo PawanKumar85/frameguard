@@ -1,0 +1,12 @@
+[package]
+name = "frameguard"
+version = "0.1.0"
+edition = "2021"
+description = "Open-source Rust SDK for video frame analysis and visual signal anomaly detection."
+license = "UNLICENSED"
+repository = "https://github.com/PawanKumar85/frameguard"
+readme = "README.md"
+
+[lib]
+name = "frameguard"
+path = "src/lib.rs"
